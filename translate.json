@@ -1,0 +1,314 @@
+{
+    "__START_GREETING__": {
+        "uz": "👋 Botga xush kelibsiz\n\nFilmlar qidirishni boshlashingiz mumkin",
+        "en": "👋 Welcome to the bot",
+        "ru": "👋 Добро пожаловать в бот"
+    },
+    "__SEARCH_MOVIE_BYCODE__": {
+        "uz": "🔢 Kod orqali qidirish",
+        "en": "🔢 Search by code",
+        "ru": "🔢 Поиск по коду"
+    },
+    "__SEARCH_MOVIE_RANDOM__": {
+        "uz": "🎲 Tasodifiy film",
+        "en": "🎲 Random movie",
+        "ru": "🎲 Случайный фильм"
+    },
+    "__ENTER_MOVIE_CODE__": {
+        "uz": "Film kodini kiriting",
+        "en": "Enter movie code",
+        "ru": "Введите код фильма"
+    },
+    "__FOUND_MOVIE__": {
+        "uz": "🎬 **{name}**\n\n🎭 **Janr:** {janr}\n🌍 **Davlat:** {country}\n🗣 **Til:** {language}",
+        "en": "🎬 **{name}**\n\n🎭 **Genre:** {janr}\n🌍 **Country:** {country}\n🗣 **Language:** {language}",
+        "ru": "🎬 **{name}**\n\n🎭 **Жанр:** {janr}\n🌍 **Страна:** {country}\n🗣 **Язык:** {language}"
+    },
+    "__DOWNLOADED_MOVIE__": {
+        "uz": "📥 Film @{bot_username} tomonidan yuklandi",
+        "en": "📥 Movie downloaded by @{bot_username}",
+        "ru": "📥 Фильм загружен через @{bot_username}"
+    },
+    "__CHOOSE_LANG__": {
+        "uz": "O'zgartirmoqchi bo'lgan tilingizni tanlang",
+        "en": "Select the language you want to change to",
+        "ru": "Выберите язык, на который вы хотите переключиться"
+    },
+    "__START_DOWNLOAD__": {
+        "uz": "📥 Yuklashni boshlash",
+        "en": "📥 Start download",
+        "ru": "📥 Начать загрузку"
+    },
+    "__UPDATE_LANG__": {
+        "uz": "Til o'zgartirildi",
+        "en": "Language has been changed",
+        "ru": "Язык был изменен"
+    },
+    "__ABOUT_COMMAND__": {
+        "uz": "Salom {name}, \n\nUshbu botda siz to'liq va sifatli 🎥film, multfilm va seriallarni topishingiz mumkin",
+        "en": "Hello {name}, \n\nIn this bot, you can find full and high-quality 🎥movies, cartoons, and series",
+        "ru": "Здравствуйте, {name}, \n\nВ этом боте вы можете найти качественные 🎥фильмы, мультфильмы и сериалы"
+    },
+    "__HELP_COMMAND__": {
+        "uz": "Salom, botni ishlatish bo'yicha muammo bo'lsa ushbu qo'llanmani ko'rib chiqing\n\n/start komandasini botni boshlash uchun ishlating\n/about — bot haqida ma'lumot\n/help — yordam bo'limi (ushbu bo'lim)\n/change_language — tilni o'zgartirish\n\nBotda film topish uchun /start ni bosing. Film kodi yoki nomi orqali qidirish tugmalaridan birini tanlang. Kod yoki nomni to'g'ri kiritganingizga ishonch hosil qiling.\n\n⚠️ Eslatma: Kanallarga obuna bo'lmasangiz, bot ishlamasligi mumkin.",
+        "en": "Hello, if you have trouble using the bot, please check this guide\n\n/start — start the bot\n/about — about the bot\n/help — help section (this section)\n/change_language — change the language\n\nTo find a movie, press /start. Choose whether to search by movie code or name. Make sure the code or name is entered correctly.\n\n⚠️ Note: The bot may not work if you don't subscribe to the required channels.",
+        "ru": "Здравствуйте! Если у вас возникли проблемы, ознакомьтесь с этим руководством\n\n/start — запустить бота\n/about — информация о боте\n/help — раздел помощи (этот раздел)\n/change_language — сменить язык\n\nЧтобы найти фильм, нажмите /start. Выберите поиск по коду или названию фильма. Убедитесь, что код или название введены верно.\n\n⚠️ Примечание: Бот может не работать, если вы не подписаны на указанные каналы."
+    },
+    "__ADMIN_MENU__": {
+        "uz": "Admin paneli\n\nXush kelibsiz, Admin!",
+        "en": "Admin Panel\n\nWelcome, Admin!",
+        "ru": "Панель администратора\n\nДобро пожаловать, Админ!"
+    },
+    "__ADMIN_MENU_BUTTONS__": {
+        "uz": "Adminlar, Foydalanuvchilar, 🎬Filmlar, 📢Kanallar",
+        "en": "Admins, Users, 🎬Movies, 📢Channels",
+        "ru": "Админы, Пользователи, 🎬Фильмы, 📢Каналы"
+    },
+    "__ADMINS_TEXT__": {
+        "uz": "Barcha Adminlar",
+        "en": "All Admins",
+        "ru": "Все админы"
+    },
+    "__ADMINS_MENU_BUTTON__": {
+        "uz": "➕Admin qo'shish",
+        "en": "➕Add Admin",
+        "ru": "➕Добавить админа"
+    },
+    "__ADMIN_INFO_TEXT__": {
+        "uz": "Admin ma'lumotlari\n\nIsmi: {full_name}\nTelegram usernamei: {admin_username}\nTelegram IDsi: {tg_id}",
+        "en": "Admin information\n\nName: {full_name}\nTelegram username: {admin_username}\nTelegram ID: {tg_id}",
+        "ru": "Информация об админе\n\nИмя: {full_name}\nTelegram username: {admin_username}\nTelegram ID: {tg_id}"
+    },
+    "__ADMIN_INFO_BUTTON_TEXT": {
+        "uz": "❌ Foydalanuvchidan adminlik huquqini olish",
+        "en": "❌ Revoke admin rights from user",
+        "ru": "❌ Лишить пользователя прав администратора"
+    },
+    "__ADD_ADMIN__": {
+        "uz": "🆔 Yangi admin qo'shish uchun foydalanuvchining Telegram ID raqamini kiriting:",
+        "en": "🆔 Please enter the Telegram ID of the user you want to add as an admin:",
+        "ru": "🆔 Пожалуйста, введите Telegram ID пользователя, которого вы хотите назначить админом:"
+    },
+    "__NO_USER__": {
+        "uz": "Kechirasiz ushbu foydalanuvchi avval botga /start bosishi kerak",
+        "en": "Sorry, this user must first press /start in the bot",
+        "ru": "Извините, этот пользователь должен сначала нажать /start в боте"
+    },
+    "__HE_IS_ADMIN__": {
+        "uz": "Ushbu foydalnuvchida adminlik huquqi mavjud",
+        "en": "This user already has admin rights",
+        "ru": "У этого пользователя уже есть права администратора"
+    },
+    "__MAKED_USER_ADMIN__": {
+        "uz": "✅Foydalanuvchi adminlikni muvaffaqiyatli qabul qildi",
+        "en": "✅User successfully promoted to admin",
+        "ru": "✅Пользователь успешно назначен администратором"
+    },
+    "__DELETE_ADMIN__": {
+        "uz": "🗑 Foydalanuvchi adminlikdan chiqarildi",
+        "en": "🗑 User has been removed from admins",
+        "ru": "🗑 Пользователь удален из администраторов"
+    },
+    "__ALL_USERS_TEXT__": {
+        "uz": "👤 Foydalanuvchilar bazasi",
+        "en": "👤 User Database",
+        "ru": "👤 База пользователей"
+    },
+    "__SEE_ALL_USERS_TEXT__": {
+        "uz": "📊 Ushbu botda {all_users} foydalanuvchi mavjud",
+        "en": "📊 There are {all_users} users in this bot",
+        "ru": "📊 В этом боте {all_users} пользователей"
+    },
+    "__SEE_USERS_NUMBER__": {
+        "uz": "👥 Foydalanuvchilar sonini ko'rish",
+        "en": "👥 View number of users",
+        "ru": "👥 Посмотреть количество пользователей"
+    },
+    "__SEND_MSG_USERS__": {
+        "uz": "📣 Foydalanuvchilarga xabar yuborish",
+        "en": "📣 Send message to users",
+        "ru": "📣 Рассылка сообщения пользователям"
+    },
+    "__START_SEND_MESSAGE__": {
+        "uz": "✍️ Xabaringizni kiriting",
+        "en": "✍️ Enter your message",
+        "ru": "✍️ Введите ваше сообщение"
+    }, 
+    "__SENDED_MESSAGE__": {
+        "uz": "✅ Xabaringiz muvaffaqiyatli yuborildi",
+        "en": "✅ Message sent successfully",
+        "ru": "✅ Ваше сообщение успешно отправлено"
+    },
+    "__SEE_ALL_CHANNELS__": {
+        "uz": "Barcha 📢kanallar",
+        "en": "All 📢channels",
+        "ru": "Все 📢Каналы"
+    },
+    "__ADD_CHANNEL_BUTTON__": {
+        "uz": "➕Kanal qo'shish",
+        "en": "➕Add Channel",
+        "ru": "➕Добавить канал"
+    },
+    "__INPUT_CHANNEL_NAME__": {
+        "uz": "🆕 Yangi kanal nomini kiriting:",
+        "en": "🆕 Please enter the name of the new channel:",
+        "ru": "🆕 Введите название нового канала:"
+    },
+    "__INPUT_CHANNEL_URL__": {
+        "uz": "🔗 Kanalning havola (URL) manzilini kiriting:",
+        "en": "🔗 Please enter the channel's URL (link):",
+        "ru": "🔗 Введите URL-адрес (ссылку) канала:"
+    },
+    "__ERROR_CHANNEL_URL__": {
+        "uz": "⚠️ Kanal manzili (URL) noto'g'ri kiritildi. Iltimos, havolani tekshirib qaytadan yuboring.",
+        "en": "⚠️ The channel URL is invalid. Please check the link and try again.",
+        "ru": "⚠️ Неверный URL-адрес канала. Пожалуйста, проверьте ссылку и попробуйте еще раз."
+    },
+    "__ADDED_CHANNEL__": {
+        "uz": "Kanal qo'shildi",
+        "en": "Channel added",
+        "ru": "Канал добавлен"
+    },
+    "__CHANNEL_IS_AVAILABLE": {
+        "uz": "Kechirasiz, ushbu kanal mavjud",
+        "en": "Sorry, this channel already exists",
+        "ru": "Извините, этот канал уже существует"
+    },
+    "__SEE_CHANNEL_INFO__": {
+        "uz": "Kanal ma'lumotlari\n\nKanal nomi: {channel_name}\nKanal URL manzili: {channel_URL}\nKanal ID si: {channel_ID}",
+        "en": "Channel information\n\nChannel name: {channel_name}\nChannel URL: {channel_URL}\nChannel ID: {channel_ID}",
+        "ru": "Информация о канале\n\nНазвание канала: {channel_name}\nURL-адрес канала: {channel_URL}\nID канала: {channel_ID}"
+    },
+    "__DELETE_BUTTON_TEXT__": {
+        "uz": "🗑Ushbu kanalni o'chirish",
+        "en": "🗑Delete this channel",
+        "ru": "🗑Удалить этот канал"
+    },
+    "__DELETED_CHANNEL": {
+        "uz": "✅Kanal o'chirildi",
+        "en": "✅Channel deleted",
+        "ru": "✅Канал удален"
+    },
+    "__NO_MOVIES__": {
+        "uz": "🚫 Filmlar mavjud emas",
+        "en": "🚫 No movies available",
+        "ru": "🚫 Фильмы отсутствуют"
+    },
+    "__ADD_MOVIES_BUTTON_TEXT__": {
+        "uz": "➕Film qo'shish",
+        "en": "➕Add Movie",
+        "ru": "➕Добавить фильм"
+    },
+    "__SEE_MOVIE_BUTTON_TEXT__": {
+        "uz": "🎬 Film ma'lumotlarini ko'rish",
+        "en": "🎬 View movie details",
+        "ru": "🎬 Посмотреть данные фильма"
+    },
+    "__SEE_ALL_MOVIES__": {
+        "uz": "📊 Botda {number_of_movies} ta film mavjud",
+        "en": "📊 There are {number_of_movies} movies in the bot",
+        "ru": "📊 В боте доступно {number_of_movies} фильмов"
+    },
+
+
+    "__GET_MOVIE_NAME__": {
+        "uz": "📝 Film nomini kiriting",
+        "en": "📝 Enter movie name",
+        "ru": "📝 Введите название фильма"
+    },
+    "__GET_MOVIE_DESCRIPTION__": {
+        "uz": "🎭 Film janrini kiriting",
+        "en": "🎭 Enter movie genre",
+        "ru": "🎭 Введите жанр фильма"
+    },
+    "__GET_MOVIE_COUNTRY__": {
+        "uz": "🌍 Film chiqarilgan davlatni kiriting",
+        "en": "🌍 Enter movie country",
+        "ru": "🌍 Введите страну производства"
+    },
+    "__GET_MOVIE_LANG__": {
+        "uz": "🗣 Film tilini kiriting",
+        "en": "🗣 Enter movie language",
+        "ru": "🗣 Введите язык фильма"
+    },
+    "__GET_MOVIE_YEAR__": {
+        "uz": "📅 Film chiqarilgan yilni kiriting",
+        "en": "📅 Enter release year",
+        "ru": "📅 Введите год выпуска"
+    },
+    "__GET_MOVIE_CODE__": {
+        "uz": "🔢 Yangi film kodini kiriting",
+        "en": "🔢 Enter new movie code",
+        "ru": "🔢 Введите новый код фильма"
+    },
+    "__GET_MOVIE_IMAGE__": {
+        "uz": "🖼 Film uchun rasm yuboring",
+        "en": "🖼 Send a poster for the movie",
+        "ru": "🖼 Отправьте постер к фильму"
+    },
+    "__GET_MOVIE__": {
+        "uz": "🎬 Film videosini yuboring",
+        "en": "🎬 Send the movie video",
+        "ru": "🎬 Отправьте видео фильма"
+    },
+    "__PLEASE_SEND_PHOTO__": {
+        "uz": "📸 Iltimos, rasm yuboring",
+        "en": "📸 Please send a photo",
+        "ru": "📸 Пожалуйста, отправьте фото"
+    },
+    "__PLEASE_SEND_VIDEO__": {
+        "uz": "📹 Iltimos, video yuboring",
+        "en": "📹 Please send a video",
+        "ru": "📹 Пожалуйста, отправьте видео"
+    },
+    "__ADDED_MOVIE__": {
+        "uz": "✅ Film qo'shildi",
+        "en": "✅ Movie added",
+        "ru": "✅ Фильм добавлен"
+    },
+    "__GET_MOVIE_BYCODE__": {
+        "uz": "📂 Ma'lumotlarni ko'rish uchun film kodini kiriting",
+        "en": "📂 Enter movie code to view details",
+        "ru": "📂 Введите код фильма для просмотра данных"
+    },
+    "__MOVIE_INFO_TEXT__": {
+        "uz": "🎬 Film ma'lumotlari\n\n📌 Nomi: {movie_name}\n🎭 Janri: {movie_genre}\n🌍 Davlati: {movie_country}\n🗣 Tili: {movie_lang}\n📅 Yili: {movie_year}",
+        "en": "🎬 Movie Information\n\n📌 Title: {movie_name}\n🎭 Genre: {movie_genre}\n🌍 Country: {movie_country}\n🗣 Language: {movie_lang}\n📅 Year: {movie_year}",
+        "ru": "🎬 Информация о фильме\n\n📌 Название: {movie_name}\n🎭 Жанр: {movie_genre}\n🌍 Страна: {movie_country}\n🗣 Язык: {movie_lang}\n📅 Год: {movie_year}"
+    },
+    "__NO_MOVIE__": {
+        "uz": "🔍 Kechirasiz, bunday kodli film topilmadi",
+        "en": "🔍 Sorry, no movie found with this code",
+        "ru": "🔍 Извините, фильм с таким кодом не найден"
+    },
+    "__DELETE_MOVIE__": {
+        "uz": "🗑 Filmni o'chirish",
+        "en": "🗑 Delete movie",
+        "ru": "🗑 Удалить фильм"
+    },
+    "__YES_NO_DELETE__": {
+        "uz": "{movie_name}\n\n⚠️ Haqiqatdan ham ushbu filmni o'chirmoqchimisiz?",
+        "en": "{movie_name}\n\n⚠️ Are you sure you want to delete this movie?",
+        "ru": "{movie_name}\n\n⚠️ Вы действительно хотите удалить этот фильм?"
+    },
+    "__CHOOSED_YES__": {
+        "uz": "✅ Ha",
+        "en": "✅ Yes",
+        "ru": "✅ Да"
+    },
+    "__CHOOSED_NO__": {
+        "uz": "❌ Yo'q",
+        "en": "❌ No",
+        "ru": "❌ Нет"
+    },
+    "__DELETED_MOVIE__": {
+        "uz": "🗑 Film muvaffaqiyatli o'chirildi",
+        "en": "🗑 Movie deleted successfully",
+        "ru": "🗑 Фильм успешно удален"
+    },
+    "__NO_DELETED_MOVIE__": {
+        "uz": "🆗 Film o'chirilmadi",
+        "en": "🆗 Movie was not deleted",
+        "ru": "🆗 Фильм не был удален"
+    }
+}
