@@ -48,8 +48,7 @@ async def geted_movie_code(msg: Message, state: FSMContext):
                        .replace("{country}", f"{country}")
                        .replace("{language}", f"{lang}")
     )
-    download_text = translate_lang("__START_DOWNLOAD__", user_lang)
-    await msg.answer_photo(poster_img, caption=update_text, reply_markup=download_movie(download_text, code))
+    await msg.answer_photo(poster_img, caption=update_text, reply_markup=download_movie(code))
     await state.clear()
 
 

@@ -234,23 +234,23 @@ def start_button(search_movie_by_code, random_text):
         text=random_text, callback_data="search_random_movie"
     )
 
-    keyboard.adjust(2)
+    keyboard.adjust(1)
     return keyboard.as_markup()
 
 
-def download_movie(download_text, code):
+def download_movie(code):
     keyboard = InlineKeyboardBuilder()
 
 
     keyboard.button(
-        text=download_text, callback_data=f"start_download:{code}"
+        text="📥", callback_data=f"start_download:{code}"
     )
 
     keyboard.button(
         text="❌", callback_data="no_need"
     )
 
-    keyboard.adjust(2)
+    keyboard.adjust(1)
     return keyboard.as_markup()
 
 
