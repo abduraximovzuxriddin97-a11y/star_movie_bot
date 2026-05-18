@@ -234,7 +234,7 @@ def start_button(search_movie_by_code, random_text):
         text=random_text, callback_data="search_random_movie"
     )
 
-    keyboard.adjust(1)
+    keyboard.adjust(2)
     return keyboard.as_markup()
 
 
