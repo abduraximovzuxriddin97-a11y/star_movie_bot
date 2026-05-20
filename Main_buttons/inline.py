@@ -250,7 +250,7 @@ def download_movie(code):
         text="❌", callback_data="no_need"
     )
 
-    keyboard.adjust(1)
+    keyboard.adjust(2)
     return keyboard.as_markup()
 
 
